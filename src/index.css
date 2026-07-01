@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: "Inter", -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  
+  --color-brand-gold: #FBBF24;
+  --color-brand-cyber: #FFD700;
+  --color-brand-bg: #FFFFFF;
+  --color-brand-surface: #F9FAFB;
+  --color-brand-border: #E5E7EB;
+}
+
+/* Custom Scrollbar styled for premium light theme */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FFFFFF;
+}
+::-webkit-scrollbar-thumb {
+  background: #E5E7EB;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #FBBF24;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #FFFFFF;
+}
+
+/* Base custom interactive states for premium light editorial aesthetic */
+.editorial-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 6px;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.editorial-card:hover {
+  border-color: #FBBF24;
+  box-shadow: 0 10px 30px -10px rgba(245, 158, 11, 0.15);
+  transform: translateY(-2px);
+}
+
+.btn-editorial-primary {
+  background-color: #FBBF24;
+  color: #111827;
+  font-weight: 600;
+  font-family: var(--font-sans);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+.btn-editorial-primary:hover {
+  background-color: #F59E0B;
+  color: #000000;
+  transform: translateY(-1px);
+}
+
+.btn-editorial-secondary {
+  background-color: transparent;
+  color: #111827;
+  border: 1px solid #E5E7EB;
+  font-weight: 500;
+  font-family: var(--font-sans);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+.btn-editorial-secondary:hover {
+  border-color: #FBBF24;
+  background-color: #FFFDF5;
+}
+
+/* Custom glow borders for elements */
+.brand-glow-border {
+  position: relative;
+}
+.brand-glow-border::after {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  background: linear-gradient(135deg, #FBBF24, #F59E0B);
+  z-index: -1;
+  opacity: 0.3;
+  transition: opacity 0.2s ease;
+}
+.brand-glow-border:hover::after {
+  opacity: 0.7;
+}
